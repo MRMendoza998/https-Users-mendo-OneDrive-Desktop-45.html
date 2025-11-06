@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🐶 Adopta un Perro - Refugio Patitas Felices 🐾</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f6fa;
+    margin: 0;
+    padding: 0;
+  }
+
+  header {
+    background-color: #DAA520;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: 28px;
+  }
+
+  .container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 20px;
+  }
+
+  h2 {
+    color: #DAA520;
+    text-align: center;
+  }
+
+  .dog-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .dog-card {
+    background-color: #fdfdfd;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+  }
+
+  .dog-card:hover {
+    transform: scale(1.05);
+  }
+
+  .dog-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+
+  .dog-card .info {
+    padding: 15px;
+  }
+
+  .dog-card h3 {
+    margin: 0 0 5px 0;
+    color: #333;
+  }
+
+  .dog-card p {
+    color: #555;
+    margin: 5px 0;
+    line-height: 1.4;
+  }
+
+  .dog-card button {
+    background-color: #DAA520;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+
+  .dog-card button:hover {
+    background-color: #DAA520;
+  }
+
+  form {
+    margin-top: 40px;
+    background-color: #eef4fb;
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+  }
+
+  input, textarea, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+
+  button[type="submit"] {
+    background-color: #DAA520;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin-top: 15px;
+    cursor: pointer;
+  }
+
+  button[type="submit"]:hover {
+    background-color: #DAA520;
+  }
+
+  footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 15px 0;
+    margin-top: 40px;
+  }
+
+  @media (max-width: 768px) {
+    .dog-list {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🐾 Refugio Patitas Felices 🐾</h1>
+  <p>Adopta, no compres — ¡Dale una segunda oportunidad a un amigo peludo!</p>
+</header>
+
+<div class="container">
+
+  <h2>🐕 Perros Disponibles para Adopción</h2>
+
+  <div class="dog-list">
+    <!-- Perro 1 -->
+    <div class="dog-card">
+      <img src="https://cdn.pixabay.com/photo/2016/02/19/10/00/dog-1209621_1280.jpg" alt="Rocky">
+      <div class="info">
+        <h3>Rocky</h3>
+        <p><strong>Edad:</strong> 2 años</p>
+        <p><strong>Raza:</strong> Mestizo</p>
+        <p>Rocky es juguetón, leal y muy cariñoso. Ideal para familias con niños.</p>
+        <button onclick="seleccionarPerro('Rocky')">Adoptar a Rocky</button>
+      </div>
+    </div>
+
+    <!-- Perro 2 -->
+    <div class="dog-card">
+      <img src="https://cdn.pixabay.com/photo/2015/03/26/09/54/dog-690176_1280.jpg" alt="Luna">
+      <div class="info">
+        <h3>Luna</h3>
+        <p><strong>Edad:</strong> 3 años</p>
+        <p><strong>Raza:</strong> Labrador</p>
+        <p>Luna es tranquila y amorosa. Le encanta pasear y recibir mimos.</p>
+        <button onclick="seleccionarPerro('Luna')">Adoptar a Luna</button>
+      </div>
+    </div>
+
+    <!-- Perro 3 -->
+    <div class="dog-card">
+      <img src="https://cdn.pixabay.com/photo/2016/02/19/10/00/dog-1209625_1280.jpg" alt="Max">
+      <div class="info">
+        <h3>Max</h3>
+        <p><strong>Edad:</strong> 1 año</p>
+        <p><strong>Raza:</strong> Pastor Alemán</p>
+        <p>Max es protector y juguetón. Perfecto para compañía y vigilancia.</p>
+        <button onclick="seleccionarPerro('Max')">Adoptar a Max</button>
+      </div>
+    </div>
+
+    <!-- Perro 4 -->
+    <div class="dog-card">
+      <img src="https://cdn.pixabay.com/photo/2015/03/26/09/39/dog-690176_1280.jpg" alt="Nina">
+      <div class="info">
+        <h3>Nina</h3>
+        <p><strong>Edad:</strong> 4 años</p>
+        <p><strong>Raza:</strong> Golden Retriever</p>
+        <p>Nina es obediente, tierna y muy fiel. Ama la compañía humana.</p>
+        <button onclick="seleccionarPerro('Nina')">Adoptar a Nina</button>
+      </div>
+    </div>
+  </div>
+
+  <h2>📋 Formulario de Adopción</h2>
+  <form onsubmit="enviarFormulario(event)">
+    <label for="nombre">Nombre completo:</label>
+    <input type="text" id="nombre" required>
+
+    <label for="correo">Correo electrónico:</label>
+    <input type="email" id="correo" required>
+
+    <label for="telefono">Teléfono:</label>
+    <input type="text" id="telefono" required>
+
+    <label for="perro">¿Qué perro deseas adoptar?</label>
+    <input type="text" id="perro" placeholder="Selecciona uno o escribe el nombre" required>
+
+    <label for="motivo">¿Por qué deseas adoptar?</label>
+    <textarea id="motivo" rows="4" required></textarea>
+
+    <button type="submit">Enviar solicitud</button>
+  </form>
+</div>
+
+<footer>
+  <p>© 2025 Refugio Patitas Felices | San Salvador, El Salvador</p>
+  <p>📧 refugio@patitasfelices.org | ☎ (503) 7000-0000</p>
+</footer>
+
+<script>
+function seleccionarPerro(nombre) {
+  document.getElementById('perro').value = nombre;
+  window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+}
+
+function enviarFormulario(event) {
+  event.preventDefault();
+  const perro = document.getElementById('perro').value;
+  alert("Gracias por tu interés en adoptar a " + perro + " 🐶. Nos pondremos en contacto contigo pronto.");
+  event.target.reset();
+}
+</script>
+
+</body>
+</html>
